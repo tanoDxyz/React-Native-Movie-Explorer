@@ -27,8 +27,6 @@ pnpm-debug.log*
 # =========================
 # Environment files
 # =========================
-.env
-.env.*
 
 # =========================
 # Android
@@ -67,3 +65,7 @@ coverage/
 # =========================
 *.swp
 *.swo
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
